@@ -8,13 +8,25 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-I'm a software engineer who builds full-stack web applications, from Django APIs and database design to responsive React interfaces. I care about clean, reliable code and interfaces people enjoy using, and I keep sharpening my skills with modern tools. Right now I'm diving into AI agents, and I'm open to freelance work and collaborations.
+Hey, I'm Andrew! I build full-stack web apps: Django on the backend, React and Next.js up front. I've been shipping apps for 4+ years, and I love making stuff that actually works and feels good to use. Lately I've been going down the AI agents rabbit hole. Got a project or an idea? I'm always down to chat.
 
-- 🔭 **Currently working on:** Expanding my full-stack development capabilities
-- 🌱 **Currently learning:** AI agents
-- 💼 **Available for:** Freelance projects, custom websites, thesis applications, and other development opportunities
+- 🔭 **Working on:** Leveling up my full-stack game
+- 🌱 **Learning:** AI agents
+- 💼 **Open to:** Freelance gigs, custom websites, thesis apps, and fun collabs
+
+---
+
+## 🚀 Stuff I've Built
+
+- **[Frills](https://frills.valwidgets.live/)**: Free stream overlays for TikTok LIVE and Twitch. Chat bubbles, alerts, goal bars, Spotify song requests, even a talking pet. Drop one link into OBS or Streamlabs and you're live, no account needed.
+- **[Valwidgets](https://valwidgets.live/)**: Valorant rank and agent mastery overlays for OBS and TikTok LIVE Studio. Pick a layout, copy the link, done.
+- **[BucketSave](https://bucketsave.logicandpixels.dev/)**: A savings tracker for Filipinos. Break big goals into smaller buckets, log your pesos, and see where you're headed.
+- **[DjangoKickstartX](https://www.djangokickstartx.me/)** ([repo](https://github.com/andrewhilario/django-kickstartx)): A CLI that sets up a Django project in one go. Pick MVP or API, function or class views, SQLite or Postgres, and it handles the virtual env too.
+- **[NextjsKickstartX](https://nextjskickstartx.vercel.app/)** ([repo](https://github.com/andrewhilario/nextjskickstartx)): Same idea for Next.js, with five starter templates (default, admin dashboard, e-commerce, blog, SaaS landing), optional PWA, and Shadcn UI, Zustand, TanStack Query, Auth.js, and Tailwind pre-wired.
+
+More at [andrewhilario.site](https://www.andrewhilario.site/).
 
 ---
 
@@ -32,7 +44,6 @@ I'm a software engineer who builds full-stack web applications, from Django APIs
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 ![Django REST](https://img.shields.io/badge/Django_REST-ff1709?style=flat&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 
 ### Databases
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat&logo=mysql&logoColor=white)
@@ -40,32 +51,19 @@ I'm a software engineer who builds full-stack web applications, from Django APIs
 
 ### Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [Project name](https://github.com/YOUR_GITHUB_USERNAME/REPO) | One-line description | React, Django, PostgreSQL |
-| [Project name](https://github.com/YOUR_GITHUB_USERNAME/REPO) | One-line description | TypeScript, Tailwind |
-
-More on my [portfolio](https://www.andrewhilario.site/).
 
 ---
 
 ## 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=andrewhilario&show_icons=true&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=andrewhilario&layout=compact&hide_border=true)
 
 ---
 
 ## 📫 Let's Connect
 
-Got a project in mind? Reach me through the badges at the top of this page.
+Got a project in mind? Hit me up through the badges at the top.
 
 ---
 
